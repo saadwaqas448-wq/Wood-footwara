@@ -1,2 +1,23 @@
-{"name":"Wood Footwara Calculator","short_name":"Footwara","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#f3f6f4","theme_color":"#14532d",
-"icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
+{
+  "id": "./",
+  "name": "Saad Calculator",
+  "short_name": "Saad Calculator",
+  "description": "Offline wood footwara calculator with local storage and PDF report export.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f4",
+  "theme_color": "#14532d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
