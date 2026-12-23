@@ -169,8 +169,8 @@ function reportPages(list,name,date){
   box(55,55,1130,220,'#14532d',24);
   text('لکڑی فٹوارہ رپورٹ',W/2,140,64,'#fff');text('SAAD CALCULATOR',W/2,235,32,'#e9c58f');
   const card=(a,w,label,val)=>{box(a,300,w,150,'#f1f7f2',18);text(label,a+w-30,340,30,'#647067','right');text(val,a+w-30,408,40,'#14532d','right',w-60)};
-  card(490,695,'مالک کا نام',name||'__________');
-  card(55,415,'تاریخ',date?date.split('-').reverse().join('-'):'__________');
+  card(630,555,'مالک کا نام',name||'__________');
+  card(55,555,'تاریخ',date?date.split('-').reverse().join('-'):'__________');
   const cols=[['نمبر شمار',200],['تین پیمائش',440],['تعداد',190],['کل فٹوارہ',300]];
   const line=(vals,y,h,bg,color,size)=>{box(55,y,1130,h,bg);let r=1185;vals.forEach((v,i)=>{const w=cols[i][1];text(String(v),r-w/2,y+h/2,size,color,'center',w-20);r-=w;x.strokeStyle='#b9ccbd';x.lineWidth=2;x.strokeRect(r,y,w,h)})};
   line(cols.map(k=>k[0]),475,90,'#166534','#fff',36);
